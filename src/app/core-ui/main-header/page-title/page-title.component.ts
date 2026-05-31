@@ -95,6 +95,7 @@ import { KeyboardConfig } from '../../../features/config/keyboard-config.model';
         overflow: hidden;
         text-overflow: ellipsis;
         white-space: nowrap;
+        min-width: 0;
         max-width: 100%;
         cursor: pointer;
         border-radius: var(--card-border-radius);
@@ -114,6 +115,7 @@ import { KeyboardConfig } from '../../../features/config/keyboard-config.model';
         display: flex;
         align-items: center;
         gap: var(--s-quarter);
+        flex-shrink: 0;
         margin-left: calc(-1 * var(--s));
         margin-right: var(--s2);
       }
